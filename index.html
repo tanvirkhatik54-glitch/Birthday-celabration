@@ -1,0 +1,900 @@
+<!--
+  Project: Secret Birthday Gift
+  Author: @saklin_01
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="author" content="@saklin_01" />
+  <title>Happy Birthday 🎂</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Chewy&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Fredoka:wght@600;700;800;900&family=Poppins:wght@400;500;600;700&family=Sniglet:wght@800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Mascot Date Verification Screen -->
+  <div id="quiz-screen">
+    <div class="quiz-card" id="quiz-card">
+      
+      <!-- Left Side: Scalloped Blush-Cream Cameo Frame with Kawaii Bunny Mascot -->
+      <div class="quiz-visual-side">
+        <span class="cameo-star s1">✦</span>
+        <span class="cameo-star s2">✿</span>
+        <span class="cameo-star s3">♥</span>
+        <span class="cameo-star s4">★</span>
+        <span class="cameo-star s5">✿</span>
+        <span class="cameo-star s6">✦</span>
+
+        <div class="visual-center-stack">
+          <div class="rosette-cameo">
+            <svg class="rosette-svg" viewBox="0 0 340 340" aria-hidden="true">
+              <path class="rosette-petals" d="M 40 18 Q 56.3 5, 72.5 18 Q 88.8 5, 105.0 18 Q 121.3 5, 137.5 18 Q 153.8 5, 170.0 18 Q 186.3 5, 202.5 18 Q 218.8 5, 235.0 18 Q 251.3 5, 267.5 18 Q 283.8 5, 300.0 18 Q 335 7, 322 40 Q 335 56.3, 322 72.5 Q 335 88.8, 322 105.0 Q 335 121.3, 322 137.5 Q 335 153.8, 322 170.0 Q 335 186.3, 322 202.5 Q 335 218.8, 322 235.0 Q 335 251.3, 322 267.5 Q 335 283.8, 322 300.0 Q 335 333, 300 322 Q 283.8 335, 267.5 322 Q 251.3 335, 235.0 322 Q 218.8 335, 202.5 322 Q 186.3 335, 170.0 322 Q 153.8 335, 137.5 322 Q 121.3 335, 105.0 322 Q 88.8 335, 72.5 322 Q 56.3 335, 40.0 322 Q 5 333, 18 300 Q 5 283.8, 18 267.5 Q 5 251.3, 18 235.0 Q 5 218.8, 18 202.5 Q 5 186.3, 18 170.0 Q 5 153.8, 18 137.5 Q 5 121.3, 18 105.0 Q 5 88.8, 18 72.5 Q 5 56.3, 18 40.0 Q 5 7, 40 18 Z" />
+              <rect x="34" y="34" width="272" height="272" rx="28" ry="28" class="rosette-ring-outer" />
+              <rect x="42" y="42" width="256" height="256" rx="22" ry="22" class="rosette-ring-inner" />
+            </svg>
+            <div class="shinchan-box mascot-box">
+              <!-- Custom Reactive Kawaii Birthday Bunny Mascot ("Mochi") -->
+              <svg id="mascot-svg" class="mascot-svg" viewBox="0 0 240 240" role="img" aria-label="Mochi Birthday Bunny">
+                <defs>
+                  <radialGradient id="bunny-bg-glow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#fff0f4" />
+                    <stop offset="100%" stop-color="#ffe0e9" stop-opacity="0.35" />
+                  </radialGradient>
+                </defs>
+                <!-- Soft Halo -->
+                <circle cx="120" cy="126" r="96" fill="url(#bunny-bg-glow)" />
+                <!-- Floating Mini Hearts -->
+                <text x="36" y="72" font-size="18" fill="#e85d75" class="mascot-sparkle">♥</text>
+                <text x="190" y="76" font-size="16" fill="#f4a261" class="mascot-sparkle" style="animation-delay:0.6s">✦</text>
+
+                <!-- Bunny Ears -->
+                <g class="bunny-ear-left">
+                  <ellipse cx="86" cy="58" rx="17" ry="42" transform="rotate(-14 86 58)" fill="#fffdfb" stroke="#5e3341" stroke-width="3.5" />
+                  <ellipse cx="87" cy="61" rx="9" ry="28" transform="rotate(-14 87 61)" fill="#ffb3c6" />
+                </g>
+                <g class="bunny-ear-right">
+                  <ellipse cx="154" cy="58" rx="17" ry="42" transform="rotate(14 154 58)" fill="#fffdfb" stroke="#5e3341" stroke-width="3.5" />
+                  <ellipse cx="153" cy="61" rx="9" ry="28" transform="rotate(14 153 61)" fill="#ffb3c6" />
+                </g>
+
+                <!-- Tiny Birthday Party Hat -->
+                <g class="bunny-hat" transform="translate(120, 42) rotate(6)">
+                  <polygon points="-22,26 0,-22 22,26" fill="#ff758f" stroke="#5e3341" stroke-width="3" stroke-linejoin="round" />
+                  <path d="M -13,10 L 13,10" stroke="#ffd166" stroke-width="4" stroke-linecap="round" />
+                  <path d="M -7,-4 L 7,-4" stroke="#fffdfb" stroke-width="3.5" stroke-linecap="round" />
+                  <circle cx="0" cy="-24" r="7" fill="#ffd166" stroke="#5e3341" stroke-width="2.5" />
+                </g>
+
+                <!-- Chubby Body & Feet -->
+                <ellipse cx="120" cy="186" rx="46" ry="34" fill="#fffdfb" stroke="#5e3341" stroke-width="3.5" />
+                <ellipse cx="120" cy="189" rx="26" ry="20" fill="#ffe5ec" />
+                <ellipse cx="90" cy="212" rx="15" ry="9" fill="#fffdfb" stroke="#5e3341" stroke-width="3" />
+                <ellipse cx="150" cy="212" rx="15" ry="9" fill="#fffdfb" stroke="#5e3341" stroke-width="3" />
+
+                <!-- Bunny Head -->
+                <ellipse cx="120" cy="122" rx="64" ry="54" fill="#fffdfb" stroke="#5e3341" stroke-width="3.5" />
+
+                <!-- Rosy Cheeks -->
+                <ellipse cx="78" cy="134" rx="11" ry="6.5" fill="#ff8fab" opacity="0.72" class="bunny-blush" />
+                <ellipse cx="162" cy="134" rx="11" ry="6.5" fill="#ff8fab" opacity="0.72" class="bunny-blush" />
+
+                <!-- Happy / Normal Eyes -->
+                <g class="bunny-eyes-normal">
+                  <ellipse cx="95" cy="118" rx="6.5" ry="8" fill="#46222e" />
+                  <circle cx="93" cy="115" r="2.5" fill="#ffffff" />
+                  <ellipse cx="145" cy="118" rx="6.5" ry="8" fill="#46222e" />
+                  <circle cx="143" cy="115" r="2.5" fill="#ffffff" />
+                  <!-- Cute Nose & Smile -->
+                  <polygon points="116,127 124,127 120,132" fill="#ff758f" />
+                  <path d="M 111,135 Q 115.5,141 120,134 Q 124.5,141 129,135" fill="none" stroke="#5e3341" stroke-width="2.6" stroke-linecap="round" />
+                </g>
+
+                <!-- Wrong Passcode Pout/Dizzy Eyes (hidden unless .is-wrong) -->
+                <g class="bunny-eyes-wrong">
+                  <path d="M 88,113 L 101,119 L 88,125" fill="none" stroke="#46222e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M 152,113 L 139,119 L 152,125" fill="none" stroke="#46222e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+                  <!-- Teardrops -->
+                  <path d="M 84,128 Q 78,136 84,140 Q 90,136 84,128 Z" fill="#72c8ff" />
+                  <path d="M 156,128 Q 150,136 156,140 Q 162,136 156,128 Z" fill="#72c8ff" />
+                  <!-- Wobbly Sad Mouth -->
+                  <polygon points="116,127 124,127 120,132" fill="#ff758f" />
+                  <path d="M 111,140 Q 120,132 129,140" fill="none" stroke="#5e3341" stroke-width="2.6" stroke-linecap="round" />
+                </g>
+
+                <!-- Little Paws Holding a Secret Heart Envelope -->
+                <g class="bunny-gift-paws">
+                  <rect x="96" y="162" width="48" height="34" rx="7" fill="#ffccd5" stroke="#5e3341" stroke-width="2.8" />
+                  <path d="M 96,165 L 120,181 L 144,165" fill="none" stroke="#5e3341" stroke-width="2.5" stroke-linejoin="round" />
+                  <path d="M 120,184 C 120,184 112,178 112,174 C 112,171 116,170 120,173 C 124,170 128,171 128,174 C 128,178 120,184 120,184 Z" fill="#e63946" />
+                  <ellipse cx="89" cy="176" rx="11" ry="8" transform="rotate(-18 89 176)" fill="#fffdfb" stroke="#5e3341" stroke-width="3" />
+                  <ellipse cx="151" cy="176" rx="11" ry="8" transform="rotate(18 151 176)" fill="#fffdfb" stroke="#5e3341" stroke-width="3" />
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="cameo-caption-pill" id="cameo-caption">✨ Mochi guards your gift ✨</div>
+        </div>
+      </div>
+
+      <!-- Right Side: Berry-Rose Lockscreen with Tactile 3D Keycap Keypad -->
+      <div class="quiz-input-side">
+        <!-- Scalloped Lace Paper Divider -->
+        <svg class="torn-deckle scalloped-divider" viewBox="0 0 36 1000" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M 36 0 L 18 0 Q 2 25 18 50 Q 2 75 18 100 Q 2 125 18 150 Q 2 175 18 200 Q 2 225 18 250 Q 2 275 18 300 Q 2 325 18 350 Q 2 375 18 400 Q 2 425 18 450 Q 2 475 18 500 Q 2 525 18 550 Q 2 575 18 600 Q 2 625 18 650 Q 2 675 18 700 Q 2 725 18 750 Q 2 775 18 800 Q 2 825 18 850 Q 2 875 18 900 Q 2 925 18 950 Q 2 975 18 1000 L 36 1000 Z" fill="#ad5d72" />
+        </svg>
+
+        <div class="passcode-container">
+          <div class="lock-badge" id="lock-badge">
+            <span class="lock-icon" id="lock-icon">🔒</span>
+            <span class="lock-label">SECRET ACCESS</span>
+          </div>
+
+          <div class="passcode-header">
+            <h3 id="quiz-title">Unlock Your Surprise</h3>
+            <p id="quiz-text">Enter the 4-digit secret code 💖</p>
+          </div>
+
+          <!-- 4 Tactile Capsule Passcode Slots -->
+          <div class="passcode-boxes-wrap" aria-label="Passcode digits">
+            <div class="passcode-box" id="b0"><span class="slot-char"></span><span class="slot-dot"></span></div>
+            <div class="passcode-box" id="b1"><span class="slot-char"></span><span class="slot-dot"></span></div>
+            <div class="passcode-box" id="b2"><span class="slot-char"></span><span class="slot-dot"></span></div>
+            <div class="passcode-box" id="b3"><span class="slot-char"></span><span class="slot-dot"></span></div>
+          </div>
+
+          <!-- Tactile 3D Pastel Squircle Keypad -->
+          <div class="keypad" id="keypad">
+            <button type="button" class="key-btn" onclick="pressKey('1')"><span>1</span></button>
+            <button type="button" class="key-btn" onclick="pressKey('2')"><span>2</span></button>
+            <button type="button" class="key-btn" onclick="pressKey('3')"><span>3</span></button>
+            <button type="button" class="key-btn" onclick="pressKey('4')"><span>4</span></button>
+            <button type="button" class="key-btn" onclick="pressKey('5')"><span>5</span></button>
+            <button type="button" class="key-btn" onclick="pressKey('6')"><span>6</span></button>
+            <button type="button" class="key-btn" onclick="pressKey('7')"><span>7</span></button>
+            <button type="button" class="key-btn" onclick="pressKey('8')"><span>8</span></button>
+            <button type="button" class="key-btn" onclick="pressKey('9')"><span>9</span></button>
+            <button type="button" class="key-btn key-action" onclick="deleteDigit()" aria-label="Delete">⌫</button>
+            <button type="button" class="key-btn" onclick="pressKey('0')"><span>0</span></button>
+            <button type="button" class="key-btn key-submit" onclick="submitBirthdayDate()" aria-label="Unlock">💖</button>
+          </div>
+
+          <button type="button" id="retry-btn" class="hidden-btn" onclick="resetQuiz()">Try Again 🔄</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Surprise Question Screen (Pastel Retro OS Window & Chunky Sticker Buttons) -->
+  <div id="surprise-screen" class="hidden-screen">
+    <div class="os-pastel-stage">
+      <!-- Animated Background Wave & Floating Particle Layer -->
+      <div class="stage-wave-layer" id="surprise-wave-layer" aria-hidden="true"></div>
+      <div class="stage-fx-layer" id="surprise-fx-layer" aria-hidden="true"></div>
+      <!-- Cute Floating Desktop Icon Badges -->
+      <div class="desktop-shortcut ds-tl" aria-hidden="true">
+        <span class="ds-icon">💌</span>
+        <span class="ds-name">love_note.txt</span>
+      </div>
+      <div class="desktop-shortcut ds-tr" aria-hidden="true">
+        <span class="ds-icon">🎂</span>
+        <span class="ds-name">wish.app</span>
+      </div>
+      <div class="desktop-shortcut ds-bl" aria-hidden="true">
+        <span class="ds-icon">🌸</span>
+        <span class="ds-name">memories.zip</span>
+      </div>
+      <div class="desktop-shortcut ds-br" aria-hidden="true">
+        <span class="ds-icon">🎀</span>
+        <span class="ds-name">surprise.pkg</span>
+      </div>
+
+      <!-- Pastel Retro Browser / Desktop Window -->
+      <div class="retro-window-card">
+        <!-- Window Title Bar -->
+        <div class="window-titlebar">
+          <div class="window-dots" aria-hidden="true">
+            <span class="win-dot dot-pink"></span>
+            <span class="win-dot dot-gold"></span>
+            <span class="win-dot dot-mint"></span>
+          </div>
+          <div class="window-address-pill" id="window-title-pill">💌 special_delivery.exe</div>
+          <div class="window-status-chip" aria-hidden="true">♥ 100%</div>
+        </div>
+
+        <!-- Window Body -->
+        <div class="window-body">
+          <!-- Decorative Mini Stars -->
+          <span class="card-bg-star cs1">✦</span>
+          <span class="card-bg-star cs2">✿</span>
+          <span class="card-bg-star cs3">♥</span>
+          <span class="card-bg-star cs4">★</span>
+
+          <div class="surprise-top-tag" id="surprise-top-tag">✨ SPECIAL DELIVERY ✨</div>
+
+          <!-- Retro Sticker Headline -->
+          <h1 class="retro-headline" id="surprise-headline">I made a little surprise for you</h1>
+
+          <!-- Polaroid / Media Player GIF Frame -->
+          <div class="dance-gif-wrap polaroid-media-frame">
+            <div class="washi-tape-strip" aria-hidden="true"></div>
+            <div class="media-viewport" id="surprise-media-viewport">
+              <img id="dance-gif" src="assets/special-delivery.gif" alt="Cute Squishy Hug Surprise GIF" />
+            </div>
+            <div class="media-player-bar">
+              <span class="player-play">▶</span>
+              <span class="player-filename" id="media-filename">special_delivery.gif</span>
+              <span class="player-icons">♥ ♫</span>
+            </div>
+          </div>
+
+          <!-- Speech Bubble Prompt -->
+          <h2 class="prompt-text speech-pill" id="surprise-prompt">Wanna take a peek? 👀</h2>
+
+          <!-- Chunky Pastel Sticker Buttons -->
+          <div class="surprise-btn-group">
+            <button type="button" id="btn-yes" class="sticker-btn btn-primary-pink" onclick="handleChoice('yes')">
+              <span class="sticker-btn-icon">💖</span>
+              <span class="sticker-btn-text">YES, SHOW ME!</span>
+            </button>
+            <button type="button" id="btn-no" class="sticker-btn btn-secondary-cream" onclick="handleChoice('no')">
+              <span class="sticker-btn-icon">🙈</span>
+              <span class="sticker-btn-text">NOPE</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mystery Gift Boxes Screen (Pastel Retro OS Window & App Slots) -->
+  <div id="gift-screen" class="hidden-screen">
+    <div class="os-pastel-stage gift-os-stage">
+      <!-- Animated Background Wave & Floating Particle Layer -->
+      <div class="stage-wave-layer" id="gift-wave-layer" aria-hidden="true"></div>
+      <div class="stage-fx-layer" id="gift-fx-layer" aria-hidden="true"></div>
+      <!-- Floating Desktop Shortcut Badges -->
+      <div class="desktop-shortcut ds-tl" aria-hidden="true">
+        <span class="ds-icon">📸</span>
+        <span class="ds-name">memories.zip</span>
+      </div>
+      <div class="desktop-shortcut ds-tr" aria-hidden="true">
+        <span class="ds-icon">🎂</span>
+        <span class="ds-name">wish.app</span>
+      </div>
+      <div class="desktop-shortcut ds-bl" aria-hidden="true">
+        <span class="ds-icon">💌</span>
+        <span class="ds-name">letter.txt</span>
+      </div>
+      <div class="desktop-shortcut ds-br" aria-hidden="true">
+        <span class="ds-icon">✨</span>
+        <span class="ds-name">birthday.os</span>
+      </div>
+
+      <!-- Pastel OS Window -->
+      <div class="retro-window-card gift-window-card">
+        <div class="window-titlebar">
+          <div class="window-dots" aria-hidden="true">
+            <span class="win-dot dot-pink"></span>
+            <span class="win-dot dot-gold"></span>
+            <span class="win-dot dot-mint"></span>
+          </div>
+          <div class="window-address-pill">🎁 mystery_gifts.app</div>
+          <div class="gift-progress-pill" id="gift-progress-pill">0 / 3 Opened</div>
+        </div>
+
+        <div class="window-body gift-window-body">
+          <!-- Decorative Mini Stars -->
+          <span class="gift-bg-star gs1">✦</span>
+          <span class="gift-bg-star gs2">✿</span>
+          <span class="gift-bg-star gs3">★</span>
+          <span class="gift-bg-star gs4">♥</span>
+
+          <!-- 3 Floating Kawaii Pastel Gift Boxes Row -->
+          <div class="mystery-boxes-row">
+            <!-- Shared Kawaii Box Parts in hidden SVG defs -->
+            <svg style="display:none">
+              <defs>
+                <g id="kawaii-box-sparkles">
+                  <path d="M 28,46 L 31,54 L 39,57 L 31,60 L 28,68 L 25,60 L 17,57 L 25,54 Z" fill="#ffd166" />
+                  <path d="M 192,42 L 194,48 L 200,50 L 194,52 L 192,58 L 190,52 L 184,50 L 190,48 Z" fill="#ff7aa4" />
+                  <circle cx="24" cy="142" r="4" fill="#72d6c9" opacity="0.85" />
+                  <circle cx="196" cy="138" r="4.5" fill="#ffd166" opacity="0.9" />
+                </g>
+                <g id="kawaii-box-face-happy">
+                  <ellipse cx="83" cy="130" rx="8" ry="5" fill="#ff6b8b" opacity="0.48" />
+                  <ellipse cx="137" cy="130" rx="8" ry="5" fill="#ff6b8b" opacity="0.48" />
+                  <circle cx="91" cy="121" r="4.8" fill="#5e243b" />
+                  <circle cx="89.5" cy="119.2" r="1.7" fill="#ffffff" />
+                  <circle cx="129" cy="121" r="4.8" fill="#5e243b" />
+                  <circle cx="127.5" cy="119.2" r="1.7" fill="#ffffff" />
+                  <path d="M 104,126 Q 110,133 116,126" fill="none" stroke="#5e243b" stroke-width="3" stroke-linecap="round" />
+                </g>
+                <g id="kawaii-box-face-wink">
+                  <ellipse cx="83" cy="130" rx="8" ry="5" fill="#ff6b8b" opacity="0.52" />
+                  <ellipse cx="137" cy="130" rx="8" ry="5" fill="#ff6b8b" opacity="0.52" />
+                  <path d="M 85,123 Q 91,115 97,123" fill="none" stroke="#5e243b" stroke-width="3.2" stroke-linecap="round" />
+                  <path d="M 123,123 Q 129,115 135,123" fill="none" stroke="#5e243b" stroke-width="3.2" stroke-linecap="round" />
+                  <path d="M 104,126 Q 110,134 116,126" fill="none" stroke="#5e243b" stroke-width="3" stroke-linecap="round" />
+                </g>
+                <g id="kawaii-box-face-cat">
+                  <ellipse cx="83" cy="130" rx="8" ry="5" fill="#ff6b8b" opacity="0.5" />
+                  <ellipse cx="137" cy="130" rx="8" ry="5" fill="#ff6b8b" opacity="0.5" />
+                  <circle cx="91" cy="121" r="4.8" fill="#5e243b" />
+                  <circle cx="89.5" cy="119.2" r="1.7" fill="#ffffff" />
+                  <circle cx="129" cy="121" r="4.8" fill="#5e243b" />
+                  <circle cx="127.5" cy="119.2" r="1.7" fill="#ffffff" />
+                  <path d="M 102,126 Q 106,132 110,126 Q 114,132 118,126" fill="none" stroke="#5e243b" stroke-width="2.8" stroke-linecap="round" />
+                </g>
+              </defs>
+            </svg>
+
+            <!-- Box 1: Strawberry Blush & Mint Bow -->
+            <div id="mystery-box-1" class="mystery-box-item float-box-1" role="button" tabindex="0" aria-label="Open Mystery Box 1" onclick="openMysteryBox(1)" onkeydown="handleBoxKeydown(event, 1)">
+              <div class="heart-box-visual">
+                <svg class="heart-box-svg kawaii-gift-svg" viewBox="0 0 220 205">
+                  <use href="#kawaii-box-sparkles"/>
+                  <ellipse cx="110" cy="189" rx="62" ry="9" fill="#e8b8c8" opacity="0.45" />
+                  <!-- Box Base -->
+                  <rect x="44" y="84" width="132" height="98" rx="18" fill="#ff9ebb" stroke="#6e2d48" stroke-width="4" />
+                  <path d="M 46,158 Q 110,170 174,158 L 174,166 Q 174,180 158,180 L 62,180 Q 46,180 46,166 Z" fill="#ff7aa4" />
+                  <!-- Belly Ribbon Band -->
+                  <rect x="44" y="144" width="132" height="18" fill="#72d6c9" stroke="#6e2d48" stroke-width="3.5" />
+                  <circle cx="72" cy="108" r="4" fill="#ffffff" opacity="0.55" />
+                  <circle cx="148" cy="106" r="3" fill="#ffffff" opacity="0.55" />
+                  <use href="#kawaii-box-face-happy"/>
+                  <!-- Animated Lifting Lid + Bow -->
+                  <g class="kawaii-box-lid">
+                    <rect x="34" y="56" width="152" height="34" rx="12" fill="#ffb8ce" stroke="#6e2d48" stroke-width="4" />
+                    <rect x="97" y="56" width="26" height="34" fill="#72d6c9" stroke="#6e2d48" stroke-width="3.5" />
+                    <!-- Fluffy Top Bow -->
+                    <path d="M 110,55 C 86,26 56,34 64,53 C 70,66 95,60 110,56 Z" fill="#98f0e1" stroke="#6e2d48" stroke-width="3.8" stroke-linejoin="round" />
+                    <path d="M 110,55 C 134,26 164,34 156,53 C 150,66 125,60 110,56 Z" fill="#98f0e1" stroke="#6e2d48" stroke-width="3.8" stroke-linejoin="round" />
+                    <circle cx="110" cy="54" r="9.5" fill="#ffd166" stroke="#6e2d48" stroke-width="3.5" />
+                  </g>
+                </svg>
+              </div>
+              <span class="box-tag-pill" id="box-tag-1">Mystery #1 ✨</span>
+            </div>
+
+            <!-- Box 2: Buttercream Gold & Berry-Rose Bow -->
+            <div id="mystery-box-2" class="mystery-box-item float-box-2" role="button" tabindex="0" aria-label="Open Mystery Box 2" onclick="openMysteryBox(2)" onkeydown="handleBoxKeydown(event, 2)">
+              <div class="heart-box-visual">
+                <svg class="heart-box-svg kawaii-gift-svg" viewBox="0 0 220 205">
+                  <use href="#kawaii-box-sparkles"/>
+                  <ellipse cx="110" cy="189" rx="62" ry="9" fill="#e8b8c8" opacity="0.45" />
+                  <!-- Box Base -->
+                  <rect x="44" y="84" width="132" height="98" rx="18" fill="#ffe28a" stroke="#6e2d48" stroke-width="4" />
+                  <path d="M 46,158 Q 110,170 174,158 L 174,166 Q 174,180 158,180 L 62,180 Q 46,180 46,166 Z" fill="#ffc947" />
+                  <!-- Belly Ribbon Band -->
+                  <rect x="44" y="144" width="132" height="18" fill="#ff6b96" stroke="#6e2d48" stroke-width="3.5" />
+                  <circle cx="70" cy="108" r="4" fill="#ffffff" opacity="0.65" />
+                  <circle cx="150" cy="106" r="3" fill="#ffffff" opacity="0.65" />
+                  <use href="#kawaii-box-face-wink"/>
+                  <!-- Animated Lifting Lid + Bow -->
+                  <g class="kawaii-box-lid">
+                    <rect x="34" y="56" width="152" height="34" rx="12" fill="#ffecaa" stroke="#6e2d48" stroke-width="4" />
+                    <rect x="97" y="56" width="26" height="34" fill="#ff6b96" stroke="#6e2d48" stroke-width="3.5" />
+                    <!-- Fluffy Top Bow -->
+                    <path d="M 110,55 C 86,26 56,34 64,53 C 70,66 95,60 110,56 Z" fill="#ff85a8" stroke="#6e2d48" stroke-width="3.8" stroke-linejoin="round" />
+                    <path d="M 110,55 C 134,26 164,34 156,53 C 150,66 125,60 110,56 Z" fill="#ff85a8" stroke="#6e2d48" stroke-width="3.8" stroke-linejoin="round" />
+                    <circle cx="110" cy="54" r="9.5" fill="#fff7e6" stroke="#6e2d48" stroke-width="3.5" />
+                  </g>
+                </svg>
+              </div>
+              <span class="box-tag-pill" id="box-tag-2">Mystery #2 ✨</span>
+            </div>
+
+            <!-- Box 3: Mint-Sky Pastel & Coral-Pink Bow -->
+            <div id="mystery-box-3" class="mystery-box-item float-box-3" role="button" tabindex="0" aria-label="Open Mystery Box 3" onclick="openMysteryBox(3)" onkeydown="handleBoxKeydown(event, 3)">
+              <div class="heart-box-visual">
+                <svg class="heart-box-svg kawaii-gift-svg" viewBox="0 0 220 205">
+                  <use href="#kawaii-box-sparkles"/>
+                  <ellipse cx="110" cy="189" rx="62" ry="9" fill="#e8b8c8" opacity="0.45" />
+                  <!-- Box Base -->
+                  <rect x="44" y="84" width="132" height="98" rx="18" fill="#a6f0e3" stroke="#6e2d48" stroke-width="4" />
+                  <path d="M 46,158 Q 110,170 174,158 L 174,166 Q 174,180 158,180 L 62,180 Q 46,180 46,166 Z" fill="#72d6c9" />
+                  <!-- Belly Ribbon Band -->
+                  <rect x="44" y="144" width="132" height="18" fill="#ff8fab" stroke="#6e2d48" stroke-width="3.5" />
+                  <circle cx="72" cy="108" r="4" fill="#ffffff" opacity="0.65" />
+                  <circle cx="148" cy="106" r="3" fill="#ffffff" opacity="0.65" />
+                  <use href="#kawaii-box-face-cat"/>
+                  <!-- Animated Lifting Lid + Bow -->
+                  <g class="kawaii-box-lid">
+                    <rect x="34" y="56" width="152" height="34" rx="12" fill="#c7f8ef" stroke="#6e2d48" stroke-width="4" />
+                    <rect x="97" y="56" width="26" height="34" fill="#ff8fab" stroke="#6e2d48" stroke-width="3.5" />
+                    <!-- Fluffy Top Bow -->
+                    <path d="M 110,55 C 86,26 56,34 64,53 C 70,66 95,60 110,56 Z" fill="#ffb3c6" stroke="#6e2d48" stroke-width="3.8" stroke-linejoin="round" />
+                    <path d="M 110,55 C 134,26 164,34 156,53 C 150,66 125,60 110,56 Z" fill="#ffb3c6" stroke="#6e2d48" stroke-width="3.8" stroke-linejoin="round" />
+                    <circle cx="110" cy="54" r="9.5" fill="#ffd166" stroke="#6e2d48" stroke-width="3.5" />
+                  </g>
+                </svg>
+              </div>
+              <span class="box-tag-pill" id="box-tag-3">Mystery #3 ✨</span>
+            </div>
+          </div>
+
+          <!-- Aesthetic OS Widget Cameo GIF -->
+          <div class="mystery-shinchan-frame" id="gift-cameo-card" onclick="triggerGiftCameoReaction(event)" role="button" tabindex="0" title="Tap for sparkles!">
+            <span class="cameo-decor-star c-star1">✦</span>
+            <span class="cameo-decor-star c-star2">♥</span>
+            <div class="shinchan-cameo-inner">
+              <img id="gift-cameo-gif" src="assets/mystery-bunny.gif" alt="Cute Corgi and Bunny Hearts GIF" />
+            </div>
+          </div>
+
+          <!-- Bottom Prompt Text -->
+          <div class="mystery-prompt-wrap">
+            <h2 class="mystery-title">Pick a mystery gift box to unwrap! 🎀</h2>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Special Box 1: Pastel Retro OS Photo Studio Viewer -->
+    <div id="memories-modal" class="gift-modal memories-board-overlay hidden">
+      <div class="memories-backdrop" onclick="closeMemoriesModal()">
+        <div class="stage-wave-layer" id="memories-wave-layer" aria-hidden="true"></div>
+        <div class="stage-fx-layer" id="memories-fx-layer" aria-hidden="true"></div>
+        <span class="mem-bg-star mbs1">✦</span>
+        <span class="mem-bg-star mbs2">★</span>
+        <span class="mem-bg-star mbs3">✦</span>
+        <span class="mem-bg-star mbs4">★</span>
+        <span class="mem-bg-star mbs5">✦</span>
+        <span class="mem-bg-star mbs6">★</span>
+        <span class="mem-bg-star mbs7">✦</span>
+        <span class="mem-bg-star mbs8">★</span>
+        <span class="mem-bg-star mbs9">✦</span>
+        <span class="mem-bg-star mbs10">★</span>
+      </div>
+
+      <div class="memories-board-container retro-window-card" id="memories-board-container">
+        <!-- Window Title Bar -->
+        <div class="window-titlebar">
+          <div class="window-dots" aria-hidden="true">
+            <span class="win-dot dot-pink"></span>
+            <span class="win-dot dot-gold"></span>
+            <span class="win-dot dot-mint"></span>
+          </div>
+          <div class="window-address-pill">📸 photo_studio.app</div>
+          <button type="button" class="memories-board-close window-close-btn" onclick="closeMemoriesModal()" title="Close Memories">✕</button>
+        </div>
+
+        <div class="memories-window-body gallery-window-body">
+          <!-- Top Album Toolbar -->
+          <div class="gallery-toolbar">
+            <div class="gallery-album-badge">✨ Favorite Moments</div>
+            <div class="gallery-toolbar-right">
+              <span class="gallery-counter-pill" id="gallery-counter">1 / 5</span>
+              <button type="button" class="gallery-heart-btn" id="gallery-heart-btn" onclick="toggleMemoryLike()">♡ Love</button>
+            </div>
+          </div>
+
+          <!-- Center Featured Photo Showcase -->
+          <div class="gallery-showcase">
+            <button type="button" class="track-arrow-btn arrow-prev gallery-nav-btn" onclick="stepGallery(-1)" title="Previous Photo">❮</button>
+
+            <div class="gallery-featured-card" id="gallery-featured-card">
+              <div class="gallery-photo-stage">
+                <div class="washi-tape-strip gallery-tape" aria-hidden="true"></div>
+                <div class="gallery-photo-frame">
+                  <img id="gallery-active-img" src="assets/hana-memory-1.jpg" alt="Birthday Cake Celebration" />
+                </div>
+              </div>
+
+              <div class="gallery-info-card">
+                <span class="gallery-sticker-badge" id="gallery-badge">🎂 Sweet Celebration</span>
+                <h3 class="gallery-photo-title" id="gallery-title">Strawberry Cake Time! 🎂</h3>
+                <p class="gallery-photo-desc" id="gallery-desc">First slice goes straight to the birthday star — full of sweetness and smiles!</p>
+                <div class="gallery-file-meta">
+                  <span class="gallery-file-pill" id="gallery-file-pill">📄 memory_01.jpg</span>
+                  <span class="gallery-meta-dots">★ ★ ★</span>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="track-arrow-btn arrow-next gallery-nav-btn" onclick="stepGallery(1)" title="Next Photo">❯</button>
+          </div>
+
+          <!-- Bottom Thumbnail Filmstrip Dock -->
+          <div class="gallery-thumb-dock" id="gallery-thumb-dock" role="tablist" aria-label="Memory thumbnails">
+            <button type="button" class="gallery-thumb-btn is-active" id="thumb-0" onclick="selectGalleryPhoto(0)" aria-label="View photo 1">
+              <img src="assets/hana-memory-1.jpg" alt="Memory 1" />
+              <span class="thumb-num">#01</span>
+            </button>
+            <button type="button" class="gallery-thumb-btn" id="thumb-1" onclick="selectGalleryPhoto(1)" aria-label="View photo 2">
+              <img src="assets/hana-memory-2.jpg" alt="Memory 2" />
+              <span class="thumb-num">#02</span>
+            </button>
+            <button type="button" class="gallery-thumb-btn" id="thumb-2" onclick="selectGalleryPhoto(2)" aria-label="View photo 3">
+              <img src="assets/hana-memory-3.jpg" alt="Memory 3" />
+              <span class="thumb-num">#03</span>
+            </button>
+            <button type="button" class="gallery-thumb-btn" id="thumb-3" onclick="selectGalleryPhoto(3)" aria-label="View photo 4">
+              <img src="assets/hana-memory-4.jpg" alt="Memory 4" />
+              <span class="thumb-num">#04</span>
+            </button>
+            <button type="button" class="gallery-thumb-btn" id="thumb-4" onclick="selectGalleryPhoto(4)" aria-label="View photo 5">
+              <img src="assets/hana-memory-5.jpg" alt="Memory 5" />
+              <span class="thumb-num">#05</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Special Box 2: Make A Wish - Pastel Retro Cake Studio -->
+    <div id="cake-modal" class="gift-modal cake-screen-overlay hidden">
+      <div class="cake-modal-backdrop" onclick="closeCakeModal()">
+        <div class="stage-wave-layer" id="cake-wave-layer" aria-hidden="true"></div>
+        <div class="stage-fx-layer" id="cake-fx-layer" aria-hidden="true"></div>
+        <!-- Sprinkled Pastel Stars in Background -->
+        <span class="cake-bg-star cks1">✦</span>
+        <span class="cake-bg-star cks2">★</span>
+        <span class="cake-bg-star cks3">✦</span>
+        <span class="cake-bg-star cks4">★</span>
+        <span class="cake-bg-star cks5">✦</span>
+        <span class="cake-bg-star cks6">✿</span>
+        <span class="cake-bg-star cks7">★</span>
+        <span class="cake-bg-star cks8">♥</span>
+      </div>
+
+      <div class="cake-card-container retro-window-card" id="cake-card-container">
+        <!-- Window Title Bar -->
+        <div class="window-titlebar">
+          <div class="window-dots" aria-hidden="true">
+            <span class="win-dot dot-pink"></span>
+            <span class="win-dot dot-gold"></span>
+            <span class="win-dot dot-mint"></span>
+          </div>
+          <div class="window-address-pill">🎂 cake_studio.app</div>
+          <button type="button" class="cake-card-close window-close-btn" onclick="closeCakeModal()" title="Close">✕</button>
+        </div>
+
+        <div class="cake-window-body flavor-berry" id="cake-window-body">
+          <!-- Studio Top Controls -->
+          <div class="cake-studio-toolbar">
+            <div class="cake-status-pill" id="cake-candles-pill">🕯️ 7 / 7 Lit</div>
+            <div class="cake-flavor-tabs" role="group" aria-label="Cake Flavor">
+              <button type="button" class="cake-flavor-btn is-active" id="flavor-btn-berry" onclick="setCakeFlavor('berry', event)">🍓 Berry</button>
+              <button type="button" class="cake-flavor-btn" id="flavor-btn-choco" onclick="setCakeFlavor('choco', event)">🍫 Choco</button>
+              <button type="button" class="cake-flavor-btn" id="flavor-btn-lemon" onclick="setCakeFlavor('lemon', event)">🍋 Lemon</button>
+            </div>
+            <button type="button" class="cake-quick-wish-btn" id="cake-quick-wish-btn" onclick="triggerCakePrimaryAction(event)">✨ Make Wish</button>
+          </div>
+
+          <h2 class="cake-hero-title" id="cake-hero-title">✨ Blow the Candles &amp; Make a Wish! ✨</h2>
+
+          <!-- Interactive Pastel Cake Studio Stage -->
+          <div class="cake-interactive-stage" id="cake-stage" onclick="handleCakeStageClick(event)">
+            <div class="cake-svg-wrap" id="cake-svg-wrap">
+              <svg class="cake-svg" viewBox="0 0 820 430" preserveAspectRatio="xMidYMid meet">
+                <defs>
+                  <filter id="glow-candle" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="5" result="blur"/>
+                    <feMerge>
+                      <feMergeNode in="blur"/>
+                      <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                  </filter>
+                  <radialGradient id="halo-glow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#fff8c9" stop-opacity="0.9"/>
+                    <stop offset="50%" stop-color="#ffe08a" stop-opacity="0.4"/>
+                    <stop offset="100%" stop-color="#ffecb3" stop-opacity="0"/>
+                  </radialGradient>
+
+                  <!-- Pastel Striped Candle + Animated Flame -->
+                  <g id="candle-stick-asset">
+                    <rect x="-6" y="0" width="12" height="44" rx="5" fill="#fffdf9" stroke="#6e2d48" stroke-width="2.4"/>
+                    <path d="M -5,11 L 5,7 M -5,22 L 5,18 M -5,33 L 5,29" stroke="#ff7aa4" stroke-width="3.2" stroke-linecap="round"/>
+                    <line x1="0" y1="0" x2="0" y2="-8" stroke="#6e2d48" stroke-width="2.4" stroke-linecap="round"/>
+                  </g>
+                  <g id="candle-flame-asset">
+                    <circle cx="0" cy="-12" r="14" fill="#fff59d" opacity="0.55" filter="url(#glow-candle)"/>
+                    <path d="M 0,-25 C 7,-15 7,-2 0,0 C -7,-2 -7,-15 0,-25 Z" fill="#ffca28" stroke="#6e2d48" stroke-width="1.4"/>
+                    <path d="M 0,-18 C 4,-10 4,-2 0,0 C -4,-2 -4,-10 0,-18 Z" fill="#ff6e40"/>
+                    <path d="M 0,-11 C 2,-6 2,-1 0,0 C -2,-1 -2,-6 0,-11 Z" fill="#ffffff"/>
+                  </g>
+                </defs>
+
+                <!-- Soft Studio Backdrop Arch & Pastel Bunting -->
+                <rect x="14" y="10" width="792" height="410" rx="26" fill="var(--cake-canvas, #fff9fc)" stroke="#f0bfd0" stroke-width="2.5"/>
+                <path d="M 54,18 Q 230,72 410,36 Q 590,72 766,18" fill="none" stroke="#6e2d48" stroke-width="2.5" stroke-dasharray="5 5"/>
+                <!-- Bunting Flags -->
+                <polygon points="95,30 125,38 106,58" fill="#ff9ec0" stroke="#6e2d48" stroke-width="2" stroke-linejoin="round"/>
+                <polygon points="160,44 190,48 173,69" fill="#ffd86e" stroke="#6e2d48" stroke-width="2" stroke-linejoin="round"/>
+                <polygon points="228,50 258,50 243,72" fill="#8ee3c8" stroke="#6e2d48" stroke-width="2" stroke-linejoin="round"/>
+                <polygon points="562,50 592,50 577,72" fill="#c7b8f8" stroke="#6e2d48" stroke-width="2" stroke-linejoin="round"/>
+                <polygon points="630,48 660,44 647,69" fill="#ffd86e" stroke="#6e2d48" stroke-width="2" stroke-linejoin="round"/>
+                <polygon points="695,38 725,30 714,58" fill="#ff9ec0" stroke="#6e2d48" stroke-width="2" stroke-linejoin="round"/>
+
+                <!-- Warm Candle Halo -->
+                <ellipse cx="410" cy="112" rx="180" ry="48" fill="url(#halo-glow)"/>
+
+                <!-- Left Companion: Mochi Party Bunny with Star Wand -->
+                <g transform="translate(115, 250)">
+                  <g class="cake-buddy-bob">
+                    <!-- Star Wand -->
+                    <line x1="36" y1="68" x2="62" y2="10" stroke="#6e2d48" stroke-width="3.5" stroke-linecap="round"/>
+                    <path d="M 62,-8 L 67,2 L 78,4 L 70,12 L 72,23 L 62,17 L 52,23 L 54,12 L 46,4 L 57,2 Z" fill="#ffd86e" stroke="#6e2d48" stroke-width="2.4" stroke-linejoin="round"/>
+                    <!-- Bunny Shadow -->
+                    <ellipse cx="0" cy="126" rx="44" ry="10" fill="rgba(110, 45, 72, 0.12)"/>
+                    <!-- Ears -->
+                    <ellipse cx="-18" cy="-12" rx="11" ry="26" transform="rotate(-12 -18 -12)" fill="#fffdfd" stroke="#6e2d48" stroke-width="3"/>
+                    <ellipse cx="-18" cy="-10" rx="5.5" ry="16" transform="rotate(-12 -18 -10)" fill="#ffb3cc"/>
+                    <ellipse cx="18" cy="-12" rx="11" ry="26" transform="rotate(12 18 -12)" fill="#fffdfd" stroke="#6e2d48" stroke-width="3"/>
+                    <ellipse cx="18" cy="-10" rx="5.5" ry="16" transform="rotate(12 18 -10)" fill="#ffb3cc"/>
+                    <!-- Party Hat -->
+                    <polygon points="-14,-4 14,-4 0,-36" fill="#ff7aa4" stroke="#6e2d48" stroke-width="2.6" stroke-linejoin="round"/>
+                    <circle cx="0" cy="-38" r="6" fill="#ffd86e" stroke="#6e2d48" stroke-width="2.2"/>
+                    <!-- Body -->
+                    <rect x="-32" y="54" width="64" height="62" rx="28" fill="#fffdfd" stroke="#6e2d48" stroke-width="3"/>
+                    <rect x="-20" y="64" width="40" height="24" rx="12" fill="#ffe1ed" stroke="#6e2d48" stroke-width="2"/>
+                    <!-- Head -->
+                    <ellipse cx="0" cy="34" rx="38" ry="32" fill="#fffdfd" stroke="#6e2d48" stroke-width="3"/>
+                    <!-- Happy Eyes & Cheeks -->
+                    <path d="M -18,32 Q -13,26 -8,32" fill="none" stroke="#6e2d48" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M 8,32 Q 13,26 18,32" fill="none" stroke="#6e2d48" stroke-width="3" stroke-linecap="round"/>
+                    <ellipse cx="-22" cy="40" rx="6" ry="3.5" fill="#ff9ec0" opacity="0.8"/>
+                    <ellipse cx="22" cy="40" rx="6" ry="3.5" fill="#ff9ec0" opacity="0.8"/>
+                    <path d="M -6,42 Q -3,46 0,42 Q 3,46 6,42" fill="none" stroke="#6e2d48" stroke-width="2.6" stroke-linecap="round"/>
+                    <!-- Paws -->
+                    <ellipse cx="32" cy="70" rx="9" ry="7" fill="#fffdfd" stroke="#6e2d48" stroke-width="2.6"/>
+                    <ellipse cx="-28" cy="74" rx="9" ry="7" fill="#fffdfd" stroke="#6e2d48" stroke-width="2.6"/>
+                  </g>
+                </g>
+
+                <!-- Pastel Scalloped Cake Pedestal Stand -->
+                <g id="cake-pedestal">
+                  <ellipse cx="410" cy="388" rx="92" ry="16" fill="var(--cake-stand-dark, #e59bb8)" stroke="#6e2d48" stroke-width="3"/>
+                  <path d="M 382,354 L 438,354 L 448,386 L 372,386 Z" fill="var(--cake-stand, #ffd7e6)" stroke="#6e2d48" stroke-width="3" stroke-linejoin="round"/>
+                  <ellipse cx="410" cy="348" rx="185" ry="28" fill="var(--cake-stand, #ffe6f0)" stroke="#6e2d48" stroke-width="3.2"/>
+                  <!-- Scalloped Plate Rim -->
+                  <path d="M 232,350 Q 252,370 272,352 Q 292,372 312,354 Q 332,374 352,356 Q 372,376 392,357 Q 412,376 432,357 Q 452,376 472,356 Q 492,374 512,354 Q 532,372 552,352 Q 572,370 588,350" fill="none" stroke="#6e2d48" stroke-width="2.6" stroke-linecap="round"/>
+                </g>
+
+                <!-- BRAND NEW KAWAII 2-TIER BIRTHDAY CAKE -->
+                <g id="kawaii-cake-main">
+                  <!-- Bottom Tier Sponge -->
+                  <rect x="262" y="254" width="296" height="94" rx="22" fill="var(--cake-sponge, #ffb3cc)" stroke="#6e2d48" stroke-width="3.2"/>
+                  <!-- Cream Filling Stripe -->
+                  <path d="M 264,306 Q 335,318 410,306 Q 485,294 556,306" fill="none" stroke="var(--cake-cream, #fffdf9)" stroke-width="8" stroke-linecap="round"/>
+
+                  <!-- Bottom Tier Frosting Drip -->
+                  <path d="M 260,256 C 260,238 560,238 560,256 L 560,276 C 542,294 524,268 506,284 C 488,300 470,268 452,286 C 434,304 416,272 398,288 C 380,304 362,272 344,288 C 326,304 308,270 290,284 C 276,296 260,280 260,274 Z" fill="var(--cake-frosting, #fff9fc)" stroke="#6e2d48" stroke-width="3.2" stroke-linejoin="round"/>
+
+                  <!-- Cute Kawaii Face on Bottom Tier -->
+                  <circle cx="364" cy="316" r="5.5" fill="#6e2d48"/>
+                  <circle cx="362" cy="314" r="1.8" fill="#ffffff"/>
+                  <circle cx="456" cy="316" r="5.5" fill="#6e2d48"/>
+                  <circle cx="454" cy="314" r="1.8" fill="#ffffff"/>
+                  <ellipse cx="346" cy="324" rx="7" ry="4" fill="var(--cake-blush, #ff7aa4)" opacity="0.65"/>
+                  <ellipse cx="474" cy="324" rx="7" ry="4" fill="var(--cake-blush, #ff7aa4)" opacity="0.65"/>
+                  <path d="M 399,322 Q 404.5,328 410,322 Q 415.5,328 421,322" fill="none" stroke="#6e2d48" stroke-width="3" stroke-linecap="round"/>
+
+                  <!-- Top Tier Sponge -->
+                  <rect x="308" y="164" width="204" height="84" rx="20" fill="var(--cake-sponge-top, #ffd1e1)" stroke="#6e2d48" stroke-width="3.2"/>
+                  <!-- Pastel Polka Dots on Top Tier -->
+                  <circle cx="336" cy="222" r="5" fill="var(--cake-accent, #ffd86e)" stroke="#6e2d48" stroke-width="1.6"/>
+                  <circle cx="410" cy="228" r="5.5" fill="var(--cake-accent-2, #8ee3c8)" stroke="#6e2d48" stroke-width="1.6"/>
+                  <circle cx="484" cy="222" r="5" fill="var(--cake-accent, #ffd86e)" stroke="#6e2d48" stroke-width="1.6"/>
+
+                  <!-- Top Tier Frosting Crown & Drips -->
+                  <path d="M 306,168 C 306,148 514,148 514,168 L 514,188 C 498,202 482,178 466,194 C 450,210 434,178 418,194 C 402,210 386,178 370,194 C 354,210 338,180 322,192 C 312,198 306,188 306,184 Z" fill="var(--cake-frosting, #fff9fc)" stroke="#6e2d48" stroke-width="3.2" stroke-linejoin="round"/>
+                  <ellipse cx="410" cy="160" rx="102" ry="18" fill="var(--cake-frosting-top, #ffffff)" stroke="#6e2d48" stroke-width="3"/>
+
+                  <!-- Whipped Cream Dollops & Berries Along Rim -->
+                  <circle cx="320" cy="248" r="10" fill="var(--cake-frosting, #fffdfd)" stroke="#6e2d48" stroke-width="2.4"/>
+                  <circle cx="350" cy="252" r="10" fill="var(--cake-frosting, #fffdfd)" stroke="#6e2d48" stroke-width="2.4"/>
+                  <circle cx="470" cy="252" r="10" fill="var(--cake-frosting, #fffdfd)" stroke="#6e2d48" stroke-width="2.4"/>
+                  <circle cx="500" cy="248" r="10" fill="var(--cake-frosting, #fffdfd)" stroke="#6e2d48" stroke-width="2.4"/>
+                  <!-- Center Heart Plaque -->
+                  <path d="M 410,262 C 410,262 394,248 394,239 C 394,233 402,230 410,237 C 418,230 426,233 426,239 C 426,248 410,262 410,262 Z" fill="var(--cake-heart, #ff5f92)" stroke="#6e2d48" stroke-width="2.4"/>
+                </g>
+
+                <!-- 7 INTERACTIVE PASTEL CANDLES (Nested safely inside translate groups) -->
+                <g class="candles-row-group">
+                  <g class="candle-item" id="candle-1" onclick="blowCandle(1, event)" transform="translate(332, 114)"><use href="#candle-stick-asset"/><g transform="translate(0, -8)"><g class="flame-wrap" id="flame-1"><use href="#candle-flame-asset"/></g></g></g>
+                  <g class="candle-item" id="candle-2" onclick="blowCandle(2, event)" transform="translate(358, 111)"><use href="#candle-stick-asset"/><g transform="translate(0, -8)"><g class="flame-wrap" id="flame-2"><use href="#candle-flame-asset"/></g></g></g>
+                  <g class="candle-item" id="candle-3" onclick="blowCandle(3, event)" transform="translate(384, 109)"><use href="#candle-stick-asset"/><g transform="translate(0, -8)"><g class="flame-wrap" id="flame-3"><use href="#candle-flame-asset"/></g></g></g>
+                  <g class="candle-item" id="candle-4" onclick="blowCandle(4, event)" transform="translate(410, 108)"><use href="#candle-stick-asset"/><g transform="translate(0, -8)"><g class="flame-wrap" id="flame-4"><use href="#candle-flame-asset"/></g></g></g>
+                  <g class="candle-item" id="candle-5" onclick="blowCandle(5, event)" transform="translate(436, 109)"><use href="#candle-stick-asset"/><g transform="translate(0, -8)"><g class="flame-wrap" id="flame-5"><use href="#candle-flame-asset"/></g></g></g>
+                  <g class="candle-item" id="candle-6" onclick="blowCandle(6, event)" transform="translate(462, 111)"><use href="#candle-stick-asset"/><g transform="translate(0, -8)"><g class="flame-wrap" id="flame-6"><use href="#candle-flame-asset"/></g></g></g>
+                  <g class="candle-item" id="candle-7" onclick="blowCandle(7, event)" transform="translate(488, 114)"><use href="#candle-stick-asset"/><g transform="translate(0, -8)"><g class="flame-wrap" id="flame-7"><use href="#candle-flame-asset"/></g></g></g>
+                </g>
+
+                <!-- Right Side: Served Cake Slice Plate (Pops in when Cut a Slice is clicked!) -->
+                <g transform="translate(690, 330)">
+                  <g class="cake-slice-plate" id="cake-slice-group">
+                    <ellipse cx="0" cy="48" rx="74" ry="18" fill="#ffffff" stroke="#6e2d48" stroke-width="3"/>
+                    <ellipse cx="0" cy="46" rx="54" ry="11" fill="#ffe6f0" stroke="#6e2d48" stroke-width="1.8" stroke-dasharray="4 4"/>
+                    <!-- Triangular Kawaii Slice -->
+                    <polygon points="-44,36 42,46 42,-4 -44,10" fill="var(--cake-sponge, #ffb3cc)" stroke="#6e2d48" stroke-width="3" stroke-linejoin="round"/>
+                    <!-- Cream Layer Inside Slice -->
+                    <line x1="-42" y1="22" x2="40" y2="21" stroke="#fffdf9" stroke-width="7" stroke-linecap="round"/>
+                    <!-- Top Frosting on Slice -->
+                    <polygon points="-44,10 42,-4 12,-28 -44,10" fill="var(--cake-frosting-top, #ffffff)" stroke="#6e2d48" stroke-width="3" stroke-linejoin="round"/>
+                    <!-- Strawberry Topping on Slice -->
+                    <circle cx="-4" cy="-12" r="9" fill="#ff5f92" stroke="#6e2d48" stroke-width="2.4"/>
+                    <text x="0" y="78" text-anchor="middle" fill="#6e2d48" font-family="'Fredoka', sans-serif" font-size="14" font-weight="700">Sweet Slice! 🍰</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Wish Celebration Ribbon -->
+          <div id="cake-wish-banner" class="cake-wish-banner hidden">
+            <div class="wish-ribbon-card">
+              <p class="wish-main-text" id="cake-wish-message">🎉 "May your year be as sweet, bright, and joyful as this cake! All your wishes will come true!" 💖🍰✨</p>
+              <div class="wish-buttons-row">
+                <button type="button" class="cake-btn-slice sticker-btn btn-gold-accent" id="cake-slice-btn" onclick="cutCakeSlice(event)">🍰 Cut a Slice!</button>
+                <button type="button" class="cake-btn-again sticker-btn btn-primary-pink" onclick="resetCake()">🕯️ Relight</button>
+                <button type="button" class="cake-btn-back sticker-btn btn-secondary-cream" onclick="closeCakeModal()">💖 Back</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Hint -->
+          <div class="cake-footer-hint" id="cake-footer-hint">
+            <span>🕯️ Pick a cake flavor, tap candles to blow them out, or click "✨ Make Wish"! 🎂</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Special Box 3: Love & Birthday Letter Modal (Pastel Retro Notepad Window) -->
+    <div id="letter-modal" class="gift-modal letter-screen-overlay hidden" onclick="handleLetterOverlayClick(event)">
+      <!-- Sprinkled Pastel Twinkling Stars in Background -->
+      <div class="letter-bg-backdrop">
+        <span class="letter-bg-star lbs1">✦</span>
+        <span class="letter-bg-star lbs2">★</span>
+        <span class="letter-bg-star lbs3">✦</span>
+        <span class="letter-bg-star lbs4">★</span>
+        <span class="letter-bg-star lbs5">✦</span>
+        <span class="letter-bg-star lbs6">★</span>
+        <span class="letter-bg-star lbs7">✦</span>
+        <span class="letter-bg-star lbs8">★</span>
+        <span class="letter-bg-star lbs9">✦</span>
+        <span class="letter-bg-star lbs10">★</span>
+        <span class="letter-bg-star lbs11">✦</span>
+        <span class="letter-bg-star lbs12">★</span>
+      </div>
+
+      <!-- Pastel Retro OS Notepad Window -->
+      <div class="letter-window-card retro-window-card">
+        <div class="window-titlebar">
+          <div class="window-dots" aria-hidden="true">
+            <span class="win-dot dot-pink"></span>
+            <span class="win-dot dot-gold"></span>
+            <span class="win-dot dot-mint"></span>
+          </div>
+          <div class="window-address-pill">💌 love_letter.txt</div>
+          <button type="button" class="letter-back-btn" onclick="closeLetterModal()" title="Back to gifts">← Back</button>
+        </div>
+
+      <!-- Letter Content Container (2-Column Landscape Card) -->
+      <div class="letter-card-container animate-letter">
+        <!-- Left Side: Tilted Checkered Photo Frame with Purple Ribbon Bow -->
+        <div class="letter-photo-column">
+          <div class="letter-polaroid-frame">
+            <!-- Gingham / Mosaic Checkered Border Wrapper -->
+            <div class="letter-gingham-wrap">
+              <div class="letter-photo-inner">
+                <img src="assets/hana-memory-1.jpg" alt="Birthday Celebration Portrait" class="letter-photo-img" />
+              </div>
+            </div>
+
+            <!-- Berry-Rose Ribbon Bow in Bottom-Left Corner -->
+            <div class="letter-purple-bow" aria-hidden="true">
+              <svg viewBox="0 0 130 130" class="bow-svg">
+                <defs>
+                  <filter id="bow-shadow" x="-30%" y="-30%" width="160%" height="160%">
+                    <feDropShadow dx="-2" dy="4" stdDeviation="3" flood-color="#431224" flood-opacity="0.45" />
+                  </filter>
+                  <linearGradient id="bow-grad-left" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#d94e74" />
+                    <stop offset="100%" stop-color="#9e2449" />
+                  </linearGradient>
+                  <linearGradient id="bow-grad-right" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#e35b80" />
+                    <stop offset="100%" stop-color="#a8284f" />
+                  </linearGradient>
+                  <linearGradient id="bow-grad-tail" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#b82f57" />
+                    <stop offset="100%" stop-color="#7c1937" />
+                  </linearGradient>
+                </defs>
+                <g filter="url(#bow-shadow)">
+                  <!-- Hanging Ribbon Tails -->
+                  <path d="M 48,58 C 36,75 22,95 14,118 C 22,112 28,110 36,116 C 42,95 48,78 52,62 Z" fill="url(#bow-grad-tail)" />
+                  <path d="M 54,60 C 44,80 38,98 34,122 C 42,114 50,114 56,118 C 58,96 58,78 58,62 Z" fill="url(#bow-grad-tail)" opacity="0.9" />
+                  
+                  <!-- Left Ribbon Loop -->
+                  <path d="M 48,54 C 22,44 2,36 4,52 C 6,68 30,66 48,58 Z" fill="url(#bow-grad-left)" />
+                  <path d="M 47,54 C 28,47 16,44 16,53 C 16,62 34,61 47,56 Z" fill="#82193a" />
+
+                  <!-- Right Ribbon Loop -->
+                  <path d="M 56,54 C 82,38 102,42 100,58 C 98,72 74,68 56,60 Z" fill="url(#bow-grad-right)" />
+                  <path d="M 57,54 C 76,43 88,47 88,56 C 88,64 70,63 57,58 Z" fill="#8a1d40" />
+
+                  <!-- Center Knot -->
+                  <ellipse cx="52" cy="56" rx="9" ry="8" fill="#8c1f42" />
+                  <ellipse cx="51" cy="55" rx="6" ry="5" fill="#c93c64" />
+                  <path d="M 47,52 Q 52,49 57,52 Q 54,61 47,59 Z" fill="#f07898" opacity="0.6" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Heartfelt Birthday / Love Letter Text -->
+        <div class="letter-text-column" role="button" tabindex="0" onclick="skipLetterTypewriter()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();skipLetterTypewriter();}" title="Click to reveal instantly">
+          <div class="letter-stack">
+            <!-- Invisible sizer locks the notepad frame to its exact final height from frame 1 -->
+            <div class="letter-ghost-sizer" id="letter-ghost-sizer" aria-hidden="true"></div>
+            <div class="letter-content-body">
+              <h2 class="letter-headline" id="letter-headline-el"></h2>
+              <p class="letter-para letter-p1" id="letter-p1-el"></p>
+              <p class="letter-para letter-p2" id="letter-p2-el"></p>
+              <p class="letter-para letter-closing" id="letter-closing-el"></p>
+            </div>
+          </div>
+          <div class="letter-skip-hint" id="letter-skip-hint">Tap the letter to reveal instantly ✨</div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Intro Screen: Pastel Clouds & Floating Rose Petals Reveal -->
+  <div id="intro-screen" onclick="revealFromClouds()" role="button" tabindex="0" aria-label="Tap to part the clouds and unlock your birthday surprise">
+    <div class="intro-sky-backdrop">
+      <span class="intro-star is1">✦</span>
+      <span class="intro-star is2">★</span>
+      <span class="intro-star is3">✦</span>
+      <span class="intro-star is4">♥</span>
+      <span class="intro-star is5">✦</span>
+      <span class="intro-star is6">★</span>
+    </div>
+
+    <!-- Floating Pastel Rose Petals Layer -->
+    <div id="intro-petals-layer"></div>
+
+    <!-- Left Cloud Bank -->
+    <div id="cloud-left" class="cloud-bank cloud-bank-left" aria-hidden="true">
+      <svg class="cloud-bank-svg" viewBox="0 0 600 900" preserveAspectRatio="none">
+        <path d="M -40,0 L 420,0 C 480,75 495,180 430,260 C 510,335 510,455 445,540 C 525,620 515,765 430,840 L 400,900 L -40,900 Z" fill="#ffd9e4" opacity="0.72"/>
+        <path d="M -40,0 L 365,0 C 445,85 450,205 380,295 C 460,375 455,500 390,585 C 465,675 440,805 365,900 L -40,900 Z" fill="#ffecf2" opacity="0.92"/>
+        <path d="M -40,0 L 315,0 C 395,95 405,230 330,325 C 410,415 395,550 325,635 C 400,725 385,825 310,900 L -40,900 Z" fill="#fff9fb"/>
+      </svg>
+    </div>
+
+    <!-- Right Cloud Bank -->
+    <div id="cloud-right" class="cloud-bank cloud-bank-right" aria-hidden="true">
+      <svg class="cloud-bank-svg" viewBox="0 0 600 900" preserveAspectRatio="none">
+        <path d="M 640,0 L 180,0 C 120,75 105,180 170,260 C 90,335 90,455 155,540 C 75,620 85,765 170,840 L 200,900 L 640,900 Z" fill="#ffd9e4" opacity="0.72"/>
+        <path d="M 640,0 L 235,0 C 155,85 150,205 220,295 C 140,375 145,500 210,585 C 135,675 160,805 235,900 L 640,900 Z" fill="#ffecf2" opacity="0.92"/>
+        <path d="M 640,0 L 285,0 C 205,95 195,230 270,325 C 190,415 205,550 275,635 C 200,725 215,825 290,900 L 640,900 Z" fill="#fff9fb"/>
+      </svg>
+    </div>
+
+    <!-- Center Floating Crest & 4s Auto-Open Indicator -->
+    <div class="intro-center-card" id="intro-center-card">
+      <div class="intro-emblem" aria-hidden="true">🌸</div>
+      <div class="intro-tag">✦ A LITTLE BIRTHDAY SECRET ✦</div>
+      <h1 class="intro-title">Floating Through The Clouds</h1>
+      <p class="intro-subtitle">Tap anywhere to part the petals, or wait a moment…</p>
+      <div class="intro-progress-track">
+        <div class="intro-progress-fill" id="intro-progress-fill"></div>
+      </div>
+      <div class="intro-timer-text" id="intro-timer-text">Opening in 4s ✨</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
